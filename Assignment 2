@@ -1,0 +1,10 @@
+# Task 1 code
+
+a=int(input("Enter the value: "))
+if a % 2 == 0:
+    print(f"{a} is a Even number")
+else:
+    print(f"{a} is a Odd number")
+
+
+#Task 2 code
